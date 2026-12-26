@@ -4,7 +4,7 @@ A small Windows app that checks a PC and helps you keep it up to date. You choos
 
 **[Download ZbedaPCScan.exe](https://github.com/dzbeda/zbeda-pc-tool/raw/main/ZbedaPCScan.exe)**
 
-Email: [zbedaops@gmail.com](mailto:zbedaops@gmail.com)
+Email: [zbedaops@gmail.com](mailto:zbedaops@gmail.com) | [LinkedIn](https://www.linkedin.com/in/davidzbeda) | [Medium](https://medium.com/@david-dudu-zbeda)
 
 ## What it does
 
