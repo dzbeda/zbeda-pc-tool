@@ -9,7 +9,9 @@ Email: [zbedaops@gmail.com](mailto:zbedaops@gmail.com) | [LinkedIn](https://www.
 ## What it does
 
 - Finds missing and outdated **drivers**, and installs the ones you choose
-- Finds **app updates**, and suggests apps that fit the PC
+- Finds **app updates**
+- **Installs popular apps** from one list: browsers, office, home, gaming, AI, development and DevOps
+- Sets up **WSL** (Linux inside Windows), and adds Docker, Kubernetes and cloud tools to it
 - Shows the **hardware**, the firmware version, and the health of the disks and battery
 - Checks **Windows security**, and shows problems that Windows has found
 - Gives the PC a **score** for office work, gaming and both, with what can improve it
@@ -30,5 +32,5 @@ Needs Windows 10 or 11.
 
 - A scan changes nothing on the PC. Before it changes drivers, the app can make a Windows restore point.
 - The app never changes the BIOS.
-- To find updates, it asks Windows Update, Microsoft's catalogs and the PC maker's site.
+- To find updates and apps, it asks Windows Update, winget, Microsoft's catalogs and the PC maker's site. Linux tools come from their official sources.
 - Save your work before you install, and keep a backup of important files.
